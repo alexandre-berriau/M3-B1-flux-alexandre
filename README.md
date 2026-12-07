@@ -1,4 +1,4 @@
-# Escale Atlantique — Brancher le flux brut d'avis
+# Escale Atlantique - Brancher le flux brut d'avis
 
 > Squelette de départ du brief **M3-B1** (FastIA).
 
