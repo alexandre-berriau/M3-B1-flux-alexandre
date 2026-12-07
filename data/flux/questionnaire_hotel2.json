@@ -1,0 +1,327 @@
+{
+ "export": "2016-12-31",
+ "hotel_id": 2,
+ "version_questionnaire": "2.3",
+ "reponses": [
+  {
+   "n_reservation": 39211,
+   "date_depart": "2016-05-08",
+   "q_accueil": 4,
+   "q_chambre": 4,
+   "q_proprete": 4,
+   "q_recommande": "oui",
+   "commentaire": "",
+   "email_client": "client39211@exemple.fr"
+  },
+  {
+   "n_reservation": 60399,
+   "date_depart": "2016-09-20",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Petit-déjeuner moyen",
+   "email_client": "client60399@exemple.fr"
+  },
+  {
+   "n_reservation": 49831,
+   "date_depart": "2016-07-12",
+   "q_accueil": 4,
+   "q_chambre": 4,
+   "q_proprete": 4,
+   "q_recommande": "oui",
+   "commentaire": "Parfait",
+   "email_client": "client49831@exemple.fr"
+  },
+  {
+   "n_reservation": 50989,
+   "date_depart": "2016-07-14",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Chambre petite",
+   "email_client": "client50989@exemple.fr"
+  },
+  {
+   "n_reservation": 22995,
+   "date_depart": "2016-01-17",
+   "q_accueil": 3,
+   "q_chambre": 2,
+   "q_proprete": 1,
+   "q_recommande": "non",
+   "commentaire": "On a attendu 45 minutes à la réception avec deux enfants fatigués, sans un mot d'excuse.",
+   "email_client": "client22995@exemple.fr"
+  },
+  {
+   "n_reservation": 40956,
+   "date_depart": "2016-05-21",
+   "q_accueil": 1,
+   "q_chambre": 1,
+   "q_proprete": 1,
+   "q_recommande": "non",
+   "commentaire": "Je suis diabétique et le restaurant a refusé d'adapter mon menu malgré ma demande à la réservation. J'ai fait un malaise le deuxième jour.",
+   "email_client": "client40956@exemple.fr"
+  },
+  {
+   "n_reservation": 61883,
+   "date_depart": "2016-09-21",
+   "q_accueil": 2,
+   "q_chambre": 3,
+   "q_proprete": 3,
+   "q_recommande": "non",
+   "commentaire": "Vue sur le parking au lieu de la vue mer payée 40 euros de plus par nuit. Je demande le remboursement du supplément.",
+   "email_client": "client61883@exemple.fr"
+  },
+  {
+   "n_reservation": 52989,
+   "date_depart": "2016-07-29",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Très bon rapport qualité-prix, chambre spacieuse et lumineuse, vue sur la mer.",
+   "email_client": "client52989@exemple.fr"
+  },
+  {
+   "n_reservation": 53119,
+   "date_depart": "2016-08-03",
+   "q_accueil": 4,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "La piscine chauffée était agréable même en novembre.",
+   "email_client": "client53119@exemple.fr"
+  },
+  {
+   "n_reservation": 43091,
+   "date_depart": "2016-05-29",
+   "q_accueil": 5,
+   "q_chambre": 4,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Sacha et Noor, à l'animation, ont été formidables avec les petits.",
+   "email_client": "client43091@exemple.fr"
+  },
+  {
+   "n_reservation": 39513,
+   "date_depart": "2016-05-15",
+   "q_accueil": 4,
+   "q_chambre": 4,
+   "q_proprete": 4,
+   "q_recommande": "oui",
+   "commentaire": "Le spa mérite le détour, Aurore est une vraie professionnelle.",
+   "email_client": "client39513@exemple.fr"
+  },
+  {
+   "n_reservation": 43977,
+   "date_depart": "2016-06-05",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "",
+   "email_client": "client43977@exemple.fr"
+  },
+  {
+   "n_reservation": 56734,
+   "date_depart": "2016-08-21",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "La famille Rousseau vous remercie pour ce séjour, les enfants parlent déjà de revenir.",
+   "email_client": "client56734@exemple.fr"
+  },
+  {
+   "n_reservation": 49829,
+   "date_depart": "2016-07-10",
+   "q_accueil": 1,
+   "q_chambre": 1,
+   "q_proprete": 2,
+   "q_recommande": "non",
+   "commentaire": "Mme Nguyen et M. Da Silva attendent toujours un geste commercial après la panne de climatisation.",
+   "email_client": "client49829@exemple.fr"
+  },
+  {
+   "n_reservation": 28245,
+   "date_depart": "2016-03-06",
+   "q_accueil": 1,
+   "q_chambre": 2,
+   "q_proprete": 2,
+   "q_recommande": "non",
+   "commentaire": "Cafards dans la salle de bain le dernier soir. On a dormi avec la lumière allumée.",
+   "email_client": "client28245@exemple.fr"
+  },
+  {
+   "n_reservation": 70212,
+   "date_depart": "2016-11-02",
+   "q_accueil": 3,
+   "q_chambre": 3,
+   "q_proprete": 3,
+   "q_recommande": "peut-être",
+   "commentaire": "Bien",
+   "email_client": "client70212@exemple.fr"
+  },
+  {
+   "n_reservation": 62094,
+   "date_depart": "2016-09-21",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Lit confortable",
+   "email_client": "client62094@exemple.fr"
+  },
+  {
+   "n_reservation": 37600,
+   "date_depart": "2016-04-30",
+   "q_accueil": 2,
+   "q_chambre": 1,
+   "q_proprete": 1,
+   "q_recommande": "non",
+   "commentaire": "Check-in à 17h au lieu de 15h, chambre pas prête, et aucune boisson offerte pendant l'attente. Nous étions douze cousins pour un mariage.",
+   "email_client": "client37600@exemple.fr"
+  },
+  {
+   "n_reservation": 47125,
+   "date_depart": "2016-06-21",
+   "q_accueil": 4,
+   "q_chambre": 4,
+   "q_proprete": 4,
+   "q_recommande": "oui",
+   "commentaire": "Bon séjour",
+   "email_client": "client47125@exemple.fr"
+  },
+  {
+   "n_reservation": 56495,
+   "date_depart": "2016-08-18",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "On reviendra",
+   "email_client": "client56495@exemple.fr"
+  },
+  {
+   "n_reservation": 60749,
+   "date_depart": "2016-09-13",
+   "q_accueil": 3,
+   "q_chambre": 3,
+   "q_proprete": 3,
+   "q_recommande": "peut-être",
+   "commentaire": "",
+   "email_client": "client60749@exemple.fr"
+  },
+  {
+   "n_reservation": 37884,
+   "date_depart": "2016-04-29",
+   "q_accueil": 4,
+   "q_chambre": 4,
+   "q_proprete": 4,
+   "q_recommande": "oui",
+   "commentaire": "RAS",
+   "email_client": "client37884@exemple.fr"
+  },
+  {
+   "n_reservation": 29859,
+   "date_depart": "2016-03-14",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "...",
+   "email_client": "client29859@exemple.fr"
+  },
+  {
+   "n_reservation": 68939,
+   "date_depart": "2016-10-29",
+   "q_accueil": 3,
+   "q_chambre": 2,
+   "q_proprete": 2,
+   "q_recommande": "non",
+   "commentaire": "Le parking annoncé gratuit nous a été facturé 25 euros par jour. Merci de corriger la facture.",
+   "email_client": "client68939@exemple.fr"
+  },
+  {
+   "n_reservation": 38715,
+   "date_depart": "2016-05-05",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Personnel au top",
+   "email_client": "client38715@exemple.fr"
+  },
+  {
+   "n_reservation": 22894,
+   "date_depart": "2016-01-15",
+   "q_accueil": 3,
+   "q_chambre": 3,
+   "q_proprete": 3,
+   "q_recommande": "peut-être",
+   "commentaire": "Bruyant",
+   "email_client": "client22894@exemple.fr"
+  },
+  {
+   "n_reservation": 56372,
+   "date_depart": "2016-08-29",
+   "q_accueil": 3,
+   "q_chambre": 2,
+   "q_proprete": 2,
+   "q_recommande": "peut-être",
+   "commentaire": "Musique du club de plage jusqu'à 2h du matin, sous nos fenêtres, avec un nourrisson.",
+   "email_client": "client56372@exemple.fr"
+  },
+  {
+   "n_reservation": 35062,
+   "date_depart": "2016-04-15",
+   "q_accueil": 3,
+   "q_chambre": 3,
+   "q_proprete": 3,
+   "q_recommande": "peut-être",
+   "commentaire": "",
+   "email_client": "client35062@exemple.fr"
+  },
+  {
+   "n_reservation": 60766,
+   "date_depart": "2016-09-15",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "",
+   "email_client": "client60766@exemple.fr"
+  },
+  {
+   "n_reservation": 28698,
+   "date_depart": "2016-03-05",
+   "q_accueil": 4,
+   "q_chambre": 4,
+   "q_proprete": 4,
+   "q_recommande": "oui",
+   "commentaire": "",
+   "email_client": "client28698@exemple.fr"
+  },
+  {
+   "n_reservation": 43189,
+   "date_depart": "2016-05-29",
+   "q_accueil": 5,
+   "q_chambre": 5,
+   "q_proprete": 5,
+   "q_recommande": "oui",
+   "commentaire": "Lit bébé installé avant notre arrivée, sans même avoir eu à le redemander. Merci.",
+   "email_client": "client43189@exemple.fr"
+  },
+  {
+   "n_reservation": 56194,
+   "date_depart": "2016-08-21",
+   "q_accueil": 2,
+   "q_chambre": 1,
+   "q_proprete": 1,
+   "q_recommande": "non",
+   "commentaire": "Mon père, en fauteuil roulant, est resté bloqué deux heures au 5e étage : l'ascenseur est en panne et personne n'est venu l'aider.",
+   "email_client": "client56194@exemple.fr"
+  }
+ ]
+}

@@ -1,0 +1,781 @@
+[
+ {
+  "review_id": "VN-750810",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-07-09T10:59:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "globetrotteur",
+   "country": null
+  },
+  "content": {
+   "title": "Piscine fermée du 12 au 18 août sans auc",
+   "body": "Piscine fermée du 12 au 18 août sans aucune information, alors que c'était la raison de notre choix avec les enfants."
+  },
+  "booking_ref": "49133"
+ },
+ {
+  "review_id": "VN-629298",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-11-07T19:53:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Jules M.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Pierre au bar nous a préparé d'excellent",
+   "body": "Pierre au bar nous a préparé d'excellents cocktails, une soirée inoubliable à deux."
+  },
+  "booking_ref": ""
+ },
+ {
+  "review_id": "VN-741390",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-09-13T22:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "S. Moreau",
+   "country": "GB"
+  },
+  "content": {
+   "title": "Salle de bain sale à l'arrivée : cheveux",
+   "body": "Salle de bain sale à l'arrivée : cheveux dans la baignoire, serviettes usagées. Le ménage a été refait après notre plainte."
+  },
+  "booking_ref": "RES-058346"
+ },
+ {
+  "review_id": "VN-443254",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-07-03T12:29:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "pedro_algarve",
+   "country": "BE"
+  },
+  "content": {
+   "title": "Navette pour l'aéroport ponctuelle et ch",
+   "body": "Navette pour l'aéroport ponctuelle et chauffeur très sympathique."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-557592",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-12-30T22:07:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "k.benali",
+   "country": "PT"
+  },
+  "content": {
+   "title": "Le serveur s'est moqué de mon accent dev",
+   "body": "Le serveur s'est moqué de mon accent devant toute la salle. Je ne m'attendais pas à ça."
+  },
+  "booking_ref": "78354"
+ },
+ {
+  "review_id": "VN-901577",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-11-21T20:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Thomas B.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Le prix affiché sur le site était 120 eu",
+   "body": "  Le prix affiché sur le site était 120 euros, on nous a facturé 165 euros sans explication. Je demande la différence. "
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-556732",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-02-20T14:20:00Z",
+  "lang": "en",
+  "author": {
+   "pseudo": "globetrotteur",
+   "country": null
+  },
+  "content": {
+   "title": "Charged twice on my credit card, please ",
+   "body": "Charged twice on my credit card, please refund the second charge."
+  },
+  "booking_ref": "RES-025127"
+ },
+ {
+  "review_id": "VN-125990",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-07-17T11:47:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "pedro_algarve",
+   "country": null
+  },
+  "content": {
+   "title": "Matelas défoncé, mal au dos pendant une ",
+   "body": "Matelas défoncé, mal au dos pendant une semaine. Je ne reviendrai pas."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-300896",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-08-20T12:34:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Jules M.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Je suis toujours sur place, chambre 118,",
+   "body": "Je suis toujours sur place, chambre 118, sans eau chaude ni chauffage depuis hier soir avec un bébé de 4 mois. Personne ne répond au téléphone."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-969634",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-03-11T14:02:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "voyageur75",
+   "country": "BE"
+  },
+  "content": {
+   "title": "Le petit-déjeuner annoncé jusqu'à 10h30 ",
+   "body": "Le petit-déjeuner annoncé jusqu'à 10h30 fermait à 10h. Pour des clients d'affaires qui ont des réunions tard la veille, c'est pénible."
+  },
+  "booking_ref": "29117"
+ },
+ {
+  "review_id": "VN-487477",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-04-20T15:10:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Jules M.",
+   "country": null
+  },
+  "content": {
+   "title": "Équipe de foot amateur, 18 joueurs",
+   "body": "Équipe de foot amateur, 18 joueurs. Les repas étaient copieux, mais le bruit du bar sous les chambres a empêché tout le monde de dormir avant le match."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-797229",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-10-26T18:43:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Tom&Lea",
+   "country": "PT"
+  },
+  "content": {
+   "title": "Déplacement professionnel de trois nuits",
+   "body": "Déplacement professionnel de trois nuits. Wifi correct, bureau dans la chambre pratique, petit-déjeuner servi tôt. Rien à redire."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-239816",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-06-10T20:42:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "pedro_algarve",
+   "country": null
+  },
+  "content": {
+   "title": "Hôtel bien placé près du métro, idéal po",
+   "body": "Hôtel bien placé près du métro, idéal pour visiter Lisbonne à pied."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-903035",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-09-02T10:08:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "zen_attitude",
+   "country": "PT"
+  },
+  "content": {
+   "title": "Séjour en famille avec nos deux enfants,",
+   "body": "Séjour en famille avec nos deux enfants, chambre 214. Le deuxième soir, une fuite d'eau au plafond a inondé la salle de bain et ma fille a glissé, elle s'est fait une entorse. Personne à la réception à 23h. Nous demandons le remboursement de la nuit."
+  },
+  "booking_ref": "57928"
+ },
+ {
+  "review_id": "VN-708792",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-08-16T14:02:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "ClaireD",
+   "country": "PT"
+  },
+  "content": {
+   "title": "Annulation gratuite selon votre site, ma",
+   "body": "Annulation gratuite selon votre site, mais 150 euros retenus. Je conteste ce prélèvement."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-300896",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-08-20T12:34:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Jules M.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Je suis toujours sur place, chambre 118,",
+   "body": "Je suis toujours sur place, chambre 118, sans eau chaude ni chauffage depuis hier soir avec un bébé de 4 mois. Personne ne répond au téléphone."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-869440",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-07-19T22:41:00Z",
+  "lang": "en",
+  "author": {
+   "pseudo": "N. Haddad",
+   "country": "PT"
+  },
+  "content": {
+   "title": "My daughter got sick after the seafood d",
+   "body": "My daughter got sick after the seafood dinner, we spent the night at the hospital. Nobody from the hotel called to ask how she was."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-159642",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2017-03-04T10:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Tom&Lea",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Climatisation en panne trois nuits sur c",
+   "body": "Climatisation en panne trois nuits sur cinq dans la suite 501, en plein mois d'août. Personne n'est venu réparer."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-202664",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-02-20T07:41:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "voyageur75",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Une prise électrique a fait des étincell",
+   "body": "Une prise électrique a fait des étincelles et a brûlé le rideau. Nous avons éteint nous-mêmes. Aucun détecteur n'a sonné."
+  },
+  "booking_ref": "25084"
+ },
+ {
+  "review_id": "VN-107540",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-05-12T08:45:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Marie_L",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Nous avons dû quitter l'hôtel un jour pl",
+   "body": "Nous avons dû quitter l'hôtel un jour plus tôt à cause des moisissures dans la salle de bain, mon mari est asthmatique. Remboursez-nous la dernière nuit."
+  },
+  "booking_ref": "RES-038413"
+ },
+ {
+  "review_id": "VN-373432",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-05-31T12:42:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "pedro_algarve",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Réveillés à 6h tous les matins par les t",
+   "body": "Réveillés à 6h tous les matins par les travaux dans la rue. On aurait aimé être prévenus à la réservation."
+  },
+  "booking_ref": "res 41961"
+ },
+ {
+  "review_id": "VN-890870",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-08-06T06:15:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "familleRousseau",
+   "country": null
+  },
+  "content": {
+   "title": "Le serveur du restaurant a pris le temps",
+   "body": "Le serveur du restaurant a pris le temps de nous conseiller un vin de l'Alentejo, parfait pour notre dîner en amoureux."
+  },
+  "booking_ref": "RES-052686"
+ },
+ {
+  "review_id": "VN-284430",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 4,
+   "scale": 5
+  },
+  "published": "2016-02-29T22:29:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Marie_L",
+   "country": "PT"
+  },
+  "content": {
+   "title": "Merci à Sofia de la réception, toujours ",
+   "body": "Merci à Sofia de la réception, toujours souriante !"
+  },
+  "booking_ref": "26701"
+ },
+ {
+  "review_id": "VN-884309",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-11-04T16:03:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Marie_L",
+   "country": "PT"
+  },
+  "content": {
+   "title": "La chambre sentait le tabac froid et les",
+   "body": "La chambre sentait le tabac froid et les draps avaient des taches. Inacceptable pour un quatre étoiles."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-360247",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-03-21T20:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Fatou D.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Un homme est entré dans notre chambre à ",
+   "body": "  Un homme est entré dans notre chambre à 2h du matin avec une carte qui fonctionnait. La réception nous a donné la même chambre que lui. Nous avons eu très peur. "
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-324643",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 0,
+   "scale": 5
+  },
+  "published": "2016-04-10T23:08:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "zen_attitude",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Odeur de gaz dans le couloir du 3e étage",
+   "body": "Odeur de gaz dans le couloir du 3e étage toute la soirée. On nous a dit que c'était normal. Ce n'est pas normal."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-907189",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-09-16T06:54:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "k.benali",
+   "country": "CH"
+  },
+  "content": {
+   "title": "Un 10/10, sans hésiter",
+   "body": "Un 10/10, sans hésiter."
+  },
+  "booking_ref": "RES-058638"
+ },
+ {
+  "review_id": "VN-554582",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-03-07T17:40:00Z",
+  "lang": "en",
+  "author": {
+   "pseudo": "Jules M.",
+   "country": "GB"
+  },
+  "content": {
+   "title": "Great location, friendly staff, but the ",
+   "body": "Great location, friendly staff, but the room was smaller than expected."
+  },
+  "booking_ref": "27681"
+ },
+ {
+  "review_id": "VN-823378",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-02-14T12:45:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "S. Moreau",
+   "country": "CH"
+  },
+  "content": {
+   "title": "J'ai trouvé des punaises de lit dans le ",
+   "body": "J'ai trouvé des punaises de lit dans le matelas, j'ai des piqûres partout sur les bras. Je veux être remboursé intégralement."
+  },
+  "booking_ref": ""
+ },
+ {
+  "review_id": "VN-556732",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-02-20T14:20:00Z",
+  "lang": "en",
+  "author": {
+   "pseudo": "globetrotteur",
+   "country": null
+  },
+  "content": {
+   "title": "Charged twice on my credit card, please ",
+   "body": "Charged twice on my credit card, please refund the second charge."
+  },
+  "booking_ref": "RES-025127"
+ },
+ {
+  "review_id": "VN-674553",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-05-04T06:19:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "S. Moreau",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Personnel adorable, Rose la femme de cha",
+   "body": "Personnel adorable, Rose la femme de chambre a été aux petits soins avec notre bébé. Nous reviendrons !"
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-224205",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 3,
+   "scale": 5
+  },
+  "published": "2016-05-17T20:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Jean-Pierre",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Un peu de bruit de la rue le samedi soir",
+   "body": "  Un peu de bruit de la rue le samedi soir, rien de grave avec les bouchons d'oreille fournis. "
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-350132",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 4,
+   "scale": 5
+  },
+  "published": "2016-05-30T10:30:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "ClaireD",
+   "country": "PT"
+  },
+  "content": {
+   "title": "Serviettes changées tous les jours, cham",
+   "body": "Serviettes changées tous les jours, chambre impeccable."
+  },
+  "booking_ref": "40954"
+ },
+ {
+  "review_id": "VN-451470",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-05-13T08:52:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "globetrotteur",
+   "country": "GB"
+  },
+  "content": {
+   "title": "Groupe de randonneurs, 12 personnes",
+   "body": "Groupe de randonneurs, 12 personnes. Accueil chaleureux, mais deux chambres n'étaient pas prêtes à 18h."
+  },
+  "booking_ref": "res 38340"
+ },
+ {
+  "review_id": "VN-324643",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 0,
+   "scale": 5
+  },
+  "published": "2016-04-10T23:08:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "zen_attitude",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Odeur de gaz dans le couloir du 3e étage",
+   "body": "Odeur de gaz dans le couloir du 3e étage toute la soirée. On nous a dit que c'était normal. Ce n'est pas normal."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-307963",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-07-08T08:37:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "globetrotteur",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Pas de bouilloire dans la chambre, domma",
+   "body": "Pas de bouilloire dans la chambre, dommage pour les amateurs de thé."
+  },
+  "booking_ref": ""
+ },
+ {
+  "review_id": "VN-549433",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-03-25T10:55:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Jules M.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Chambre calme côté cour, literie confort",
+   "body": "Chambre calme côté cour, literie confortable, j'ai bien dormi avant ma réunion."
+  },
+  "booking_ref": "RES-031314"
+ },
+ {
+  "review_id": "VN-443254",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-07-03T12:29:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "pedro_algarve",
+   "country": "BE"
+  },
+  "content": {
+   "title": "Navette pour l'aéroport ponctuelle et ch",
+   "body": "Navette pour l'aéroport ponctuelle et chauffeur très sympathique."
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-379766",
+  "hotel": "Escale Atlantique Centre - Lisboa",
+  "rating": {
+   "overall": 2,
+   "scale": 5
+  },
+  "published": "2016-03-02T11:50:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "ClaireD",
+   "country": "CH"
+  },
+  "content": {
+   "title": "Le minibar m'a été facturé alors que je ",
+   "body": "Le minibar m'a été facturé alors que je n'y ai pas touché. 38 euros pour rien."
+  },
+  "booking_ref": "RES-026631"
+ },
+ {
+  "review_id": "VN-536390",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 1,
+   "scale": 5
+  },
+  "published": "2016-10-24T20:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Fatou D.",
+   "country": "FR"
+  },
+  "content": {
+   "title": "Intoxication alimentaire pour quatre per",
+   "body": "  Intoxication alimentaire pour quatre personnes de notre groupe après le dîner de jeudi, deux ont fini aux urgences de Faro. "
+  },
+  "booking_ref": null
+ },
+ {
+  "review_id": "VN-685181",
+  "hotel": "Escale Atlantique Oceano - Algarve",
+  "rating": {
+   "overall": 5,
+   "scale": 5
+  },
+  "published": "2016-05-08T20:00:00Z",
+  "lang": "fr",
+  "author": {
+   "pseudo": "Nuno",
+   "country": "FR"
+  },
+  "content": {
+   "title": "La rose sur l'oreiller, quelle délicate ",
+   "body": "  La rose sur l'oreiller, quelle délicate attention. "
+  },
+  "booking_ref": null
+ }
+]
